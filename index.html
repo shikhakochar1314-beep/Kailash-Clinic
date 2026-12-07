@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kailash Clinic & Kailash Chemist | Dr. Amit Kochar - DLF Phase 3, Gurugram</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #f8fafc;
+        }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(10px);
+        }
+    </style>
+</head>
+<body class="text-slate-800 antialiased">
+
+    <!-- Top Quick-Contact Bar -->
+    <div class="bg-teal-800 text-white text-sm py-2 px-4">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="flex items-center gap-2 text-center sm:text-left">
+                <i class="bi bi-geo-alt-fill text-teal-300"></i>
+                <span>U1, 24, U Block, DLF Phase 3, Sector 24, Gurugram, Haryana 122022</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="tel:+919810149657" class="hover:text-teal-200 font-semibold flex items-center gap-1">
+                    <i class="bi bi-telephone-fill"></i> +91 98101 49657
+                </a>
+                <a href="https://www.google.com/maps/search/?api=1&query=U1,+24,+U+Block,+DLF+Phase+3,+Sector+24,+Gurugram,+Haryana+122022" target="_blank" class="underline hover:text-teal-200">
+                    Open in Google Maps
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation -->
+    <header class="sticky top-0 z-50 glass-nav border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-teal-600 text-white flex items-center justify-center text-xl font-bold shadow-md">
+                    <i class="bi bi-heart-pulse-fill"></i>
+                </div>
+                <div>
+                    <span class="text-xl font-extrabold text-slate-900 tracking-tight block leading-none">Kailash Clinic</span>
+                    <span class="text-xs font-semibold text-teal-600 tracking-wider uppercase">& Kailash Chemist</span>
+                </div>
+            </a>
+
+            <!-- Desktop Menu -->
+            <nav class="hidden md:flex items-center gap-8 font-medium text-slate-600">
+                <a href="#about" class="hover:text-teal-600 transition">Dr. Amit Kochar</a>
+                <a href="#industry" class="hover:text-teal-600 transition">Experience</a>
+                <a href="#services" class="hover:text-teal-600 transition">Services</a>
+                <a href="#chemist" class="hover:text-teal-600 transition">Kailash Chemist</a>
+                <a href="#gallery" class="hover:text-teal-600 transition">Clinic & Updates</a>
+                <a href="#contact" class="hover:text-teal-600 transition">Location</a>
+            </nav>
+
+            <!-- Action Buttons -->
+            <div class="flex items-center gap-3">
+                <a href="tel:+919810149657" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border-2 border-teal-600 text-teal-700 font-semibold hover:bg-teal-50 transition">
+                    <i class="bi bi-telephone-outbound-fill"></i> Call Now
+                </a>
+                <button onclick="openBookingModal()" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-teal-600 text-white font-semibold hover:bg-teal-700 shadow-md transition">
+                    <i class="bi bi-calendar-check"></i> Book Visit
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION: Introducing Dr. Amit Kochar (photo1.jpg) -->
+    <section id="about" class="relative overflow-hidden bg-gradient-to-br from-teal-50 via-white to-sky-50 py-14 lg:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                
+                <!-- Left Text Column -->
+                <div class="lg:col-span-6 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-teal-100 text-teal-800 text-sm font-semibold">
+                        <i class="bi bi-award-fill"></i> 20+ Years of Trusted Medical Excellence
+                    </div>
+                    
+                    <h1 class="text-4xl sm:text-5xl font-extrabold text-slate-900 leading-tight">
+                        Compassionate Care by <span class="text-teal-600">Dr. Amit Kochar</span>
+                    </h1>
+                    
+                    <p class="text-lg text-slate-700 font-semibold">
+                        MBBS (MAMC, Delhi) • MD (Medicine) — General Physician & Pediatric Specialist
+                    </p>
+                    
+                    <p class="text-slate-600 leading-relaxed text-base sm:text-lg">
+                        Welcome to <strong>Kailash Clinic</strong> in DLF Phase 3, Gurugram. With two decades of clinical expertise and an academic foundation from Maulana Azad Medical College (MAMC), Delhi, Dr. Amit Kochar provides accurate diagnosis and personalized treatment for patients of all ages—from infants to seniors. Supported by two dedicated clinic nurses and our adjacent in-house pharmacy, we ensure a smooth, reassuring healthcare experience.
+                    </p>
+
+                    <div class="flex flex-wrap gap-4 pt-2">
+                        <a href="tel:+919810149657" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-teal-600 text-white font-bold hover:bg-teal-700 shadow-lg shadow-teal-600/20 transition">
+                            <i class="bi bi-telephone-fill"></i> Call: 9810149657
+                        </a>
+                        <a href="https://www.google.com/maps/search/?api=1&query=U1,+24,+U+Block,+DLF+Phase+3,+Sector+24,+Gurugram,+Haryana+122022" target="_blank" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white text-slate-800 border border-slate-300 font-bold hover:bg-slate-50 shadow-sm transition">
+                            <i class="bi bi-map-fill text-teal-600"></i> Google Maps
+                        </a>
+                    </div>
+
+                    <!-- Trust Badges -->
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slate-200">
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-extrabold text-teal-700">20+ Yrs</p>
+                            <p class="text-xs sm:text-sm text-slate-500 font-medium">Clinical Experience</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-extrabold text-teal-700">MAMC</p>
+                            <p class="text-xs sm:text-sm text-slate-500 font-medium">Delhi Alumnus</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-extrabold text-teal-700">2 Nurses</p>
+                            <p class="text-xs sm:text-sm text-slate-500 font-medium">Dedicated Care Staff</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Image Column (photo1.jpg) -->
+                <div class="lg:col-span-6">
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-slate-200">
+                        <img src="photo1.jpg" alt="Dr. Amit Kochar at Kailash Clinic" class="w-full h-auto object-cover">
+                        <div class="bg-gradient-to-r from-slate-900 via-slate-800 to-teal-900 p-5 text-white flex items-center justify-between">
+                            <div>
+                                <p class="text-lg font-bold">Dr. Amit Kochar</p>
+                                <p class="text-xs sm:text-sm text-teal-300">MBBS (MAMC Delhi), MD Medicine • Consultant Physician</p>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-teal-600/40 border border-teal-400/30 text-xs font-semibold">
+                                Kailash Clinic
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- WORKING IN THE INDUSTRY SECTION (photo2.jpg & photo4.jpg) -->
+    <section id="industry" class="py-16 bg-white border-y border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Images of Dr. Amit Kochar at Medical Summits & Initiatives -->
+                <div class="lg:col-span-6 grid grid-cols-2 gap-4">
+                    <div onclick="openLightbox(this)" class="cursor-pointer group rounded-2xl overflow-hidden shadow-lg bg-slate-100 border border-slate-200 flex flex-col">
+                        <div class="aspect-[3/4] overflow-hidden">
+                            <img src="photo2.jpg" alt="Dr. Amit Kochar at Rhythm 2.0 Medical Summit" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        </div>
+                        <div class="p-3 bg-slate-50 text-xs font-semibold text-slate-700 text-center">
+                            Rhythm 2.0 Hypertension & Heart Summit
+                        </div>
+                    </div>
+                    <div onclick="openLightbox(this)" class="cursor-pointer group rounded-2xl overflow-hidden shadow-lg bg-slate-100 border border-slate-200 mt-6 flex flex-col">
+                        <div class="aspect-[3/4] overflow-hidden">
+                            <img src="photo4.jpg" alt="Dr. Amit Kochar at Act at 30 Heart Health Initiative" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        </div>
+                        <div class="p-3 bg-slate-50 text-xs font-semibold text-slate-700 text-center">
+                            #ISupportActAt30 Heart Health Initiative
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Story & Reputation -->
+                <div class="lg:col-span-6 space-y-5">
+                    <span class="text-teal-600 font-bold uppercase tracking-wider text-sm">Two Decades of Dedication</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">A Reputation Built on Patient Trust & Medical Leadership</h2>
+                    <p class="text-slate-600 leading-relaxed">
+                        Over the past 20 years in the medical industry, Dr. Amit Kochar has become a trusted name in Gurugram and actively participates in national medical summits and preventive health initiatives—such as hypertension awareness and early heart-check campaigns. Families return generation after generation because of his calm demeanor, thorough examinations, and ethical treatment plans.
+                    </p>
+                    <p class="text-slate-600 leading-relaxed">
+                        Inside Kailash Clinic, Dr. Kochar is assisted by <strong>two trained nurses</strong> who help manage patient flow, check vitals promptly, and ensure every visitor—especially children and elderly patients—feels comfortable and cared for.
+                    </p>
+                    <ul class="space-y-3 pt-2">
+                        <li class="flex items-center gap-3 text-slate-700 font-medium">
+                            <i class="bi bi-check-circle-fill text-teal-600 text-lg"></i> Patient-first, unhurried consultations
+                        </li>
+                        <li class="flex items-center gap-3 text-slate-700 font-medium">
+                            <i class="bi bi-check-circle-fill text-teal-600 text-lg"></i> Gentle pediatric care for infants & children
+                        </li>
+                        <li class="flex items-center gap-3 text-slate-700 font-medium">
+                            <i class="bi bi-check-circle-fill text-teal-600 text-lg"></i> Assisted by two attentive nursing staff members
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- MEDICAL SERVICES SECTION -->
+    <section id="services" class="py-16 lg:py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-teal-600 font-bold uppercase tracking-wider text-sm">Comprehensive Healthcare</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2">Medical Services at Kailash Clinic</h2>
+                <p class="text-slate-600 mt-3">Expert diagnosis and treatment for everyday illnesses, seasonal infections, pediatric needs, and official medical documentation.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Service 1 -->
+                <div class="bg-white p-7 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition">
+                    <div class="w-12 h-12 rounded-xl bg-teal-100 text-teal-700 flex items-center justify-center text-2xl mb-5">
+                        <i class="bi bi-stethoscope"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">General Physician</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Complete adult healthcare covering blood pressure, hypertension, diabetes, digestive issues, and preventive checkups.</p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-white p-7 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition">
+                    <div class="w-12 h-12 rounded-xl bg-sky-100 text-sky-700 flex items-center justify-center text-2xl mb-5">
+                        <i class="bi bi-emoji-smile"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Pediatric Care</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Specialized, gentle medical care for infants, toddlers, and growing children, ensuring safe recovery and peace of mind for parents.</p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-white p-7 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition">
+                    <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center text-2xl mb-5">
+                        <i class="bi bi-virus"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Dengue, Infections & Flu</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Prompt diagnosis and monitoring for dengue, typhoid, viral fevers, major infections, as well as everyday cold, cough, and allergies.</p>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-white p-7 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-2xl mb-5">
+                        <i class="bi bi-file-earmark-medical"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Medical Certifications</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Authorized medical fitness certificates, sick leave documentation, school/college health forms, and employment medical clearances.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KAILASH CHEMIST SECTION -->
+    <section id="chemist" class="py-16 bg-teal-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-teal-800/70 border border-teal-700 rounded-3xl p-8 sm:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-8 space-y-4">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-700 text-teal-200 text-xs font-bold uppercase tracking-wider">
+                        <i class="bi bi-capsule-pill"></i> Seamless Care & Pharmacy
+                    </div>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold">Kailash Chemist — Right Next Door</h2>
+                    <p class="text-teal-100 text-base sm:text-lg leading-relaxed">
+                        Owned and operated by Dr. Amit Kochar right beside Kailash Clinic at the exact same address, <strong>Kailash Chemist</strong> complements your consultation. Once your checkup is complete, you can immediately pick up genuine, prescribed medicines without traveling elsewhere.
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2 text-sm text-teal-100">
+                        <div class="flex items-center gap-2">
+                            <i class="bi bi-check2-circle text-teal-300 text-lg"></i> 100% Authentic & Properly Stored Medicines
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <i class="bi bi-check2-circle text-teal-300 text-lg"></i> Direct Prescription Fulfillment Next Door
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-4 bg-white text-slate-800 rounded-2xl p-6 shadow-xl space-y-4">
+                    <h3 class="font-bold text-lg text-slate-900 border-b pb-2">Chemist & Clinic Desk</h3>
+                    <p class="text-sm text-slate-600 flex items-start gap-2">
+                        <i class="bi bi-geo-alt-fill text-teal-600 mt-1"></i>
+                        <span>U1, 24, U Block, DLF Phase 3, Sector 24, Gurugram, Haryana 122022</span>
+                    </p>
+                    <p class="text-sm text-slate-600 flex items-center gap-2">
+                        <i class="bi bi-telephone-fill text-teal-600"></i>
+                        <a href="tel:+919810149657" class="font-bold text-teal-700 hover:underline">+91 98101 49657</a>
+                    </p>
+                    <button onclick="openBookingModal()" class="w-full py-3 rounded-xl bg-teal-600 text-white font-bold hover:bg-teal-700 transition">
+                        Book Appointment Now
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CLINIC SHOWCASE & COMMUNITY POSTER SECTION (photo5.jpg & photo7.jpg) -->
+    <section id="gallery" class="py-16 lg:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-teal-600 font-bold uppercase tracking-wider text-sm">Clinic & Community</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-1">Inside Kailash Clinic & Patient Outreach</h2>
+                <p class="text-slate-600 mt-2">Click on either image below to view it in full screen.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                
+                <!-- Clinic Interior & Credentials (photo5.jpg) -->
+                <div onclick="openLightbox(this)" class="cursor-pointer group rounded-3xl overflow-hidden border border-slate-200 shadow-md hover:shadow-xl transition bg-slate-50 flex flex-col">
+                    <div class="aspect-square overflow-hidden bg-slate-100">
+                        <img src="photo5.jpg" alt="Inside Kailash Clinic - Consultation Desk, Examination Area, and Medical Degrees" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                    </div>
+                    <div class="p-6 flex justify-between items-center bg-white">
+                        <div>
+                            <h3 class="font-bold text-slate-900 text-lg">Inside Kailash Clinic</h3>
+                            <p class="text-sm text-slate-600">Consultation desk, examination table & verified medical degrees</p>
+                        </div>
+                        <i class="bi bi-arrows-fullscreen text-teal-600 text-xl"></i>
+                    </div>
+                </div>
+
+                <!-- Clinic Poster / Community Greeting (photo7.jpg) -->
+                <div onclick="openLightbox(this)" class="cursor-pointer group rounded-3xl overflow-hidden border border-slate-200 shadow-md hover:shadow-xl transition bg-slate-50 flex flex-col">
+                    <div class="aspect-square overflow-hidden bg-slate-100">
+                        <img src="photo7.jpg" alt="Dr. Amit Kochar Clinic Poster & Community Outreach" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                    </div>
+                    <div class="p-6 flex justify-between items-center bg-white">
+                        <div>
+                            <h3 class="font-bold text-slate-900 text-lg">Community & Clinic Outreach</h3>
+                            <p class="text-sm text-slate-600">Dr. Amit Kochar • Consultant Physician (9810149657)</p>
+                        </div>
+                        <i class="bi bi-arrows-fullscreen text-teal-600 text-xl"></i>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- LOCATION & CONTACT SECTION -->
+    <section id="contact" class="py-16 bg-slate-100 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+                
+                <!-- Contact Details Card -->
+                <div class="lg:col-span-5 bg-white rounded-3xl p-8 shadow-sm border border-slate-200 flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <span class="text-teal-600 font-bold uppercase tracking-wider text-sm">Visit Us</span>
+                        <h2 class="text-3xl font-extrabold text-slate-900">Kailash Clinic & Kailash Chemist</h2>
+                        <p class="text-slate-600 text-sm">Conveniently located in U Block, DLF Phase 3, Gurugram.</p>
+
+                        <div class="space-y-4 pt-4">
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-lg bg-teal-50 text-teal-600 flex items-center justify-center shrink-0 text-lg">
+                                    <i class="bi bi-geo-alt-fill"></i>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-slate-900">Clinic & Chemist Address</p>
+                                    <p class="text-slate-600 text-sm">U1, 24, U Block, DLF Phase 3, Sector 24, Gurugram, Haryana 122022</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-lg bg-teal-50 text-teal-600 flex items-center justify-center shrink-0 text-lg">
+                                    <i class="bi bi-telephone-fill"></i>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-slate-900">Phone / Appointments</p>
+                                    <a href="tel:+919810149657" class="text-teal-700 font-bold text-lg hover:underline">+91 98101 49657</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-4">
+                        <a href="tel:+919810149657" class="flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-teal-600 text-white font-bold hover:bg-teal-700 transition">
+                            <i class="bi bi-telephone-fill"></i> Call Clinic
+                        </a>
+                        <a href="https://www.google.com/maps/search/?api=1&query=U1,+24,+U+Block,+DLF+Phase+3,+Sector+24,+Gurugram,+Haryana+122022" target="_blank" class="flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-slate-900 text-white font-bold hover:bg-slate-800 transition">
+                            <i class="bi bi-compass-fill"></i> Google Maps
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Interactive Google Map Embed -->
+                <div class="lg:col-span-7 rounded-3xl overflow-hidden shadow-sm border border-slate-200 min-h-[350px] bg-slate-200">
+                    <iframe 
+                        title="Kailash Clinic Location Map"
+                        src="https://maps.google.com/maps?q=U1,%2024,%20U%20Block,%20DLF%20Phase%203,%20Sector%2024,%20Gurugram,%20Haryana%20122022&t=&z=16&ie=UTF8&iwloc=&output=embed" 
+                        class="w-full h-full border-0 min-h-[350px]" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-900 text-slate-400 py-10 text-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-4">
+            <div>
+                <p class="text-white font-bold text-base">Kailash Clinic & Kailash Chemist</p>
+                <p>Dr. Amit Kochar (MBBS MAMC Delhi, MD Medicine) • U1, 24, U Block, DLF Phase 3, Gurugram</p>
+            </div>
+            <div class="flex items-center gap-6">
+                <a href="tel:+919810149657" class="hover:text-white transition">Call: 9810149657</a>
+                <a href="https://www.google.com/maps/search/?api=1&query=U1,+24,+U+Block,+DLF+Phase+3,+Sector+24,+Gurugram,+Haryana+122022" target="_blank" class="hover:text-white transition">Directions</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE APPOINTMENT MODAL -->
+    <div id="bookingModal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl relative">
+            <button onclick="closeBookingModal()" class="absolute top-5 right-5 text-slate-400 hover:text-slate-700 text-2xl">
+                <i class="bi bi-x-lg"></i>
+            </button>
+            
+            <h3 class="text-2xl font-extrabold text-slate-900">Book an Appointment</h3>
+            <p class="text-sm text-slate-600 mt-1">Fill in your details to send an instant appointment request via WhatsApp or call us directly.</p>
+            
+            <form id="appointmentForm" onsubmit="sendWhatsAppBooking(event)" class="space-y-4 mt-5">
+                <div>
+                    <label class="block text-xs font-bold uppercase text-slate-600 mb-1">Patient Name</label>
+                    <input type="text" id="patientName" required placeholder="Enter full name" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-teal-500 outline-none">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold uppercase text-slate-600 mb-1">Consultation Type</label>
+                    <select id="consultType" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-teal-500 outline-none">
+                        <option>General Physician Consultation</option>
+                        <option>Pediatric (Child) Consultation</option>
+                        <option>Fever / Dengue / Infection Checkup</option>
+                        <option>Cold, Cough & Seasonal Care</option>
+                        <option>Medical Certification</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-xs font-bold uppercase text-slate-600 mb-1">Preferred Date</label>
+                    <input type="date" id="visitDate" required class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-teal-500 outline-none">
+                </div>
+                <button type="submit" class="w-full py-3 rounded-xl bg-teal-600 text-white font-bold hover:bg-teal-700 transition flex items-center justify-center gap-2">
+                    <i class="bi bi-whatsapp"></i> Confirm via WhatsApp
+                </button>
+            </form>
+
+            <div class="mt-4 pt-4 border-t border-slate-100 text-center">
+                <p class="text-xs text-slate-500 mb-2">Prefer a direct phone call?</p>
+                <a href="tel:+919810149657" class="inline-flex items-center gap-2 text-teal-700 font-bold hover:underline">
+                    <i class="bi bi-telephone-fill"></i> Call +91 98101 49657
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- IMAGE LIGHTBOX MODAL -->
+    <div id="lightboxModal" onclick="closeLightbox()" class="fixed inset-0 z-50 hidden bg-black/85 flex items-center justify-center p-4 cursor-pointer">
+        <img id="lightboxImg" src="" alt="Enlarged View" class="max-h-[85vh] max-w-[90vw] rounded-xl shadow-2xl">
+    </div>
+
+    <!-- JAVASCRIPT FOR INTERACTIVITY -->
+    <script>
+        function openBookingModal() {
+            document.getElementById('bookingModal').classList.remove('hidden');
+        }
+
+        function closeBookingModal() {
+            document.getElementById('bookingModal').classList.add('hidden');
+        }
+
+        function sendWhatsAppBooking(e) {
+            e.preventDefault();
+            const name = document.getElementById('patientName').value;
+            const type = document.getElementById('consultType').value;
+            const date = document.getElementById('visitDate').value;
+            
+            const message = `Hello Kailash Clinic, I would like to book an appointment with Dr. Amit Kochar.%0A*Patient Name:* ${name}%0A*Purpose:* ${type}%0A*Preferred Date:* ${date}`;
+            window.open(`https://wa.me/919810149657?text=${message}`, '_blank');
+            closeBookingModal();
+        }
+
+        function openLightbox(element) {
+            const imgSrc = element.querySelector('img').src;
+            document.getElementById('lightboxImg').src = imgSrc;
+            document.getElementById('lightboxModal').classList.remove('hidden');
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightboxModal').classList.add('hidden');
+        }
+    </script>
+</body>
+</html>
